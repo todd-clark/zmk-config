@@ -6,6 +6,7 @@
 #include <dt-bindings/zmk/bt.h>
 
 / {
+#ifdef CONFIG_ZMK_STUDIO
     combos {
         compatible = "zmk,combos";
         unlock_studio {
@@ -19,6 +20,7 @@
             bindings = <&bootloader>;
         };
     };
+#endif
 
     keymap {
         compatible = "zmk,keymap";
